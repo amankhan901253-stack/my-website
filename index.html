@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Font Awesome (stable version) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+<link rel="icon" href="logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="stylesheet.css">
+
+<title>Spotify Clone</title>
+</head>
+
+<body>
+
+<div class="main">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="nav">
+
+            <div class="nav-option">
+                <i class="fa-solid fa-house"></i>
+                <a href="#">Home</a>
+            </div>
+
+            <div class="nav-option">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <a href="#">Search</a>
+            </div>
+
+        </div>
+
+        <div class="library">
+
+            <div class="option">
+
+                <div class="lib-option" style="display:flex; align-items:center; gap:10px;">
+                    <img src="library_icon.png" alt="library">
+                    <a href="#">Your Library</a>
+                </div>
+
+                <div class="icons">
+                    <i class="fa-solid fa-plus"></i>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+
+            </div>
+
+            <div class="lib-box">
+
+                <div class="box">
+                    <p>Create your first playlist</p>
+                    <p>It's easy, we'll help you</p>
+                    <button class="badge">Create playlist</button>
+                </div>
+
+                <div class="box">
+                    <p>Let's find some podcasts to follow</p>
+                    <p>We'll keep you updated on new episodes</p>
+                    <button class="badge">Browse podcasts</button>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <!-- Sticky Navbar -->
+        <div class="sticky-nav">
+
+            <div class="sticky-nav-icons">
+                <img src="backward_icon.png" alt="back">
+                <img src="forward_icon.png" alt="forward">
+            </div>
+
+            <div class="sticky-nav-options">
+                <button class="badge">Explore Premium</button>
+                <button class="dark-badge">
+                    <i class="fa-regular fa-circle-down"></i> Install App
+                </button>
+                <i class="fa-regular fa-user"></i>
+            </div>
+
+        </div>
+
+        <!-- Row 1 -->
+        <div class="card">
+            <div class="img"><img src="card3img.jpeg" alt="song"></div>
+            <div class="img"><img src="card1img.jpeg" alt="song"></div>
+            <div class="img"><img src="card4img.jpeg" alt="song"></div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="card">
+            <div class="img"><img src="card5img.jpeg" alt="song"></div>
+            <div class="img"><img src="card6img.jpeg" alt="song"></div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Music Player -->
+<div class="music-player">
+
+    <!-- LEFT -->
+    <div class="player-left">
+        <img src="card3img.jpeg" class="img-music" alt="song">
+        <div class="song-info">
+            <div>Song Name</div>
+            <div style="font-size:12px; opacity:0.7;">Artist</div>
+        </div>
+    </div>
+
+    <!-- CENTER -->
+    <div class="player-center">
+        <div class="controls">
+            <i class="fa-solid fa-backward-step"></i>
+            <i class="fa-solid fa-play"></i>
+            <i class="fa-solid fa-forward-step"></i>
+        </div>
+        <input type="range" min="0" max="100" value="20" class="progress-bar">
+    </div>
+
+    <!-- RIGHT -->
+    <div class="player-right">
+        <i class="fa-solid fa-volume-high"></i>
+        <input type="range" min="0" max="100" value="20">
+    </div>
+
+</div>
+
+</body>
+</html>
